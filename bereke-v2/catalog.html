@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BEREKE</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥖</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="catalog" data-nav="catalog" data-title="n_catalog">
+<div id="hdr"></div>
+<main>
+<div class="pagehead"><div class="wrap"><h2 data-i18n="n_catalog"></h2><p data-i18n="cat_sub"></p></div></div>
+<section style="padding-top:20px"><div class="wrap">
+<div class="filters"><input id="fq" data-i18n-ph="f_search" aria-label="Search"><select id="fcat"></select>
+<select id="fprice"><option value="" data-i18n="f_anyprice"></option><option value="100" data-i18n="f_p100"></option><option value="200" data-i18n="f_p200"></option><option value="999" data-i18n="f_p200p"></option></select>
+<select id="fdisc"><option value="0" data-i18n="f_anydisc"></option><option value="30" data-i18n="f_d30"></option><option value="40" data-i18n="f_d40"></option><option value="45" data-i18n="f_d45"></option></select>
+<select id="floc"></select>
+<select id="fsort" style="grid-column:span 2"><option value="new" data-i18n="f_new"></option><option value="price" data-i18n="f_price"></option><option value="disc" data-i18n="f_disc"></option></select>
+<button class="btn ghost" id="fReset" data-i18n="f_reset"></button></div>
+<div class="grid" id="grid"></div><p class="empty" id="none" hidden data-i18n="none"></p></div></section>
+</main>
+<div id="ftr"></div>
+<div id="toast" role="status"></div>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/app.js"></script>
+</body></html>
